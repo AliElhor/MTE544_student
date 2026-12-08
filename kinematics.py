@@ -13,8 +13,8 @@ class mecanum_kinematics:
 
         # TODO Part 1: Complete the missing parts
         self.r=wheel_radius
-        self.lx=lx*(0.1, 0.1, -0.1, -0.1)
-        self.ly=ly*(0.1, -0.1, 0.1, -0.1)
+        self.lx=lx*np.array([0.1, 0.1, -0.1, -0.1])
+        self.ly=ly*np.array([0.1, -0.1, 0.1, -0.1])
         self.max_wheel_speed=max_wheel_speed
 
 
