@@ -1,0 +1,10 @@
+Trial: Goal A odom only
+Goal coordinates (x, y): 0.0071429298259317875, 0.9928573369979858
+Goal orientation: w: 1.0
+Localization configuration: odom
+Modified parameter (if applicable): NA
+Default value:
+Tested value:
+Goal reached (Y/N): Y
+Collision occurred (Y/N): N
+Observations: Odom seems to have worked fine for this trajectory, with no collisions and following the A* algorithm well. The final heading however was not the selected heading. 

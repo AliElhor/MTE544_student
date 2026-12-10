@@ -1,0 +1,10 @@
+Trial: B_odom
+Goal x: 4.021429061889648
+Goal y: 1.9714287519454956
+Localization configuration: odom
+Modified parameter:
+Default value:
+Tested value:
+Goal reached (Y/N): N
+Collision (Y/N): Y
+Observations: Odom drift causes robot to crash around into one of the obstacles as it turns around the second wall
