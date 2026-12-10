@@ -1,0 +1,10 @@
+Trial: B_pf
+Goal x: 4.021429061889648 
+Goal y: 1.9714287519454956
+Localization configuration: particle filter
+Modified parameter: NA
+Default value:
+Tested value:
+Goal reached (Y/N): Y
+Collision (Y/N): N
+Observations: Particle filter tracks A* trajectory extremely well where odometry would have failed
