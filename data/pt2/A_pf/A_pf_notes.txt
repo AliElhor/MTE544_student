@@ -1,0 +1,10 @@
+Trial: A_pf
+Goal x: 0.0071429298259317875 
+Goal y: 0.9928573369979858
+Localization configuration: Particle filter
+Modified parameter: NA
+Default value: 
+Tested value:
+Goal reached (Y/N): Y
+Collision (Y/N): N
+Observations: Target reached, particle filter tracking is much better than odometry
