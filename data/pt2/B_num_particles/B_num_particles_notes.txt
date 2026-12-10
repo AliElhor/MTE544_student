@@ -1,0 +1,10 @@
+Trial: B_num_particles
+Goal x: 4.021429061889648
+Goal y: 1.9714287519454956
+Localization configuration: particle filter
+Modified parameter: num_particles
+Default value: 500
+Tested value: 10
+Goal reached (Y/N): Y
+Collision (Y/N): N
+Observations:

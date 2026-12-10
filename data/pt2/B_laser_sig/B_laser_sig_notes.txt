@@ -1,0 +1,10 @@
+Trial: B_laser_sig
+Goal x: 4.021429061889648
+Goal y: 1.9714287519454956
+Localization configuration: particle filter
+Modified parameter: laser_sig
+Default value: 0.1
+Tested value: 0.8
+Goal reached (Y/N): Y
+Collision (Y/N): N
+Observations:
