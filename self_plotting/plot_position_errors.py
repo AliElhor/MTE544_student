@@ -37,8 +37,8 @@ def print_statistics():
         "A_pf",
         "B_odom",
         "B_pf",
-        "B_param1",
-        "B_param2"
+        "B_num_particles",
+        "B_laser_sig"
     ]
 
     print("\nPOSITION ERROR STATISTICS")
@@ -88,8 +88,8 @@ def main():
 
     trials = [
         ("B_pf", "Default PF", "tab:blue", "-"),
-        ("B_param1", args.param1, "tab:orange", "--"),
-        ("B_param2", args.param2, "tab:green", "-.")
+        ("B_num_particles", args.param1, "tab:orange", "-"),
+        ("B_laser_sig", args.param2, "tab:green", "-")
     ]
 
     fig, ax = plt.subplots(figsize=(8, 4))
