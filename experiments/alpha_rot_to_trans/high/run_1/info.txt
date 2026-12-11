@@ -1,0 +1,6 @@
+2302 samples over 230.1 s
+  localization position error: mean 0.020 m, max 0.062 m, final 0.020 m
+  odometry     position error: mean 0.252 m, max 0.577 m, final 0.577 m
+  localization heading error : mean 0.007 rad, max 0.243 rad
+  odometry     heading error : mean 0.029 rad, max 0.125 rad
+saved trajectories.png, errors.png

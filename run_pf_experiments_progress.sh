@@ -112,9 +112,26 @@ def ensure_alive(processes):
         if proc.poll() is not None: raise RuntimeError(f'process exited early: {proc.args} ({proc.returncode})')
 
 def await_topic(topic,work,log,processes):
-    ensure_alive(processes)
-    command(['ros2','topic','echo',topic,'--once','--qos-reliability','best_effort'],work,a.startup_timeout,log)
-    ensure_alive(processes)
+    deadline = time.monotonic() + a.startup_timeout
+
+    while time.monotonic() < deadline:
+        ensure_alive(processes)
+
+        try:
+            command(
+                ['ros2', 'topic', 'echo', topic,
+                 '--once', '--qos-reliability', 'best_effort'],
+                work, 5, log
+            )
+            ensure_alive(processes)
+            return
+
+        except (subprocess.CalledProcessError,
+                subprocess.TimeoutExpired):
+            say(f'      Waiting for {topic}...')
+            time.sleep(2)
+
+    raise RuntimeError(f'Timed out waiting for {topic}')
 
 def say(message):
     print(message, flush=True)

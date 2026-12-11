@@ -1,0 +1,40 @@
+{
+  "parameter": "num_particles",
+  "level": "high",
+  "value": 15811,
+  "repeat": 2,
+  "goal_xy": [
+    4.021429061889648,
+    1.9714287519454956
+  ],
+  "controller_reached": true,
+  "collision": "not measured",
+  "status": "controller_reached",
+  "configuration": {
+    "num_particles": 15811,
+    "alpha_trans": 0.1,
+    "alpha_rot": 0.1,
+    "alpha_rot_to_trans": 0.02,
+    "alpha_trans_to_rot": 0.05,
+    "z_hit": 0.9,
+    "z_rand": 0.1,
+    "laser_sig": 0.1,
+    "resample_neff_ratio": 0.5
+  },
+  "wall_seconds": 231.1457326210002,
+  "final_ground_truth_xy": [
+    3.935864757833762,
+    2.0221023902201516
+  ],
+  "final_localization_xy": [
+    3.9710167578672118,
+    2.0325014788238702
+  ],
+  "final_ground_truth_distance_to_requested_goal_m": 0.09944379188546093,
+  "final_localization_distance_to_requested_goal_m": 0.07919140335422227,
+  "sim_seconds_from_goal_reference": 233.604,
+  "samples": 2374,
+  "mean_error_m": 0.07160606076114603,
+  "max_error_m": 0.26762748363957334,
+  "final_error_m": 0.03665793434087145
+}

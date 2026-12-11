@@ -1,0 +1,40 @@
+{
+  "parameter": "laser_sig",
+  "level": "low",
+  "value": 0.0031622776601683794,
+  "repeat": 2,
+  "goal_xy": [
+    4.021429061889648,
+    1.9714287519454956
+  ],
+  "controller_reached": true,
+  "collision": "not measured",
+  "status": "controller_reached",
+  "configuration": {
+    "num_particles": 500,
+    "alpha_trans": 0.1,
+    "alpha_rot": 0.1,
+    "alpha_rot_to_trans": 0.02,
+    "alpha_trans_to_rot": 0.05,
+    "z_hit": 0.9,
+    "z_rand": 0.1,
+    "laser_sig": 0.0031622776601683794,
+    "resample_neff_ratio": 0.5
+  },
+  "wall_seconds": 225.1846168619959,
+  "final_ground_truth_xy": [
+    3.9621415375174074,
+    2.013467079883893
+  ],
+  "final_localization_xy": [
+    3.974363981875047,
+    2.036292042948762
+  ],
+  "final_ground_truth_distance_to_requested_goal_m": 0.07267896230715828,
+  "final_localization_distance_to_requested_goal_m": 0.0801396797882001,
+  "sim_seconds_from_goal_reference": 227.80800000000002,
+  "samples": 2315,
+  "mean_error_m": 0.037477919945316136,
+  "max_error_m": 0.09664909587307914,
+  "final_error_m": 0.025891448105276278
+}
